@@ -1,0 +1,12 @@
+[2025-10-10 14:03:12] INFO  Server started on http://localhost:3000
+[2025-10-10 14:03:13] INFO  Database connected successfully (PostgreSQL)
+[2025-10-10 14:03:15] INFO  GET /api/users 200 OK (45ms)
+[2025-10-10 14:03:18] WARN  Missing "Authorization" header in request /api/profile
+[2025-10-10 14:03:22] ERROR Failed to fetch user details: user_id=42 not found
+[2025-10-10 14:03:27] INFO  POST /api/login 200 OK (132ms)
+[2025-10-10 14:03:30] INFO  User authenticated: satishnaikawadi (id=17)
+[2025-10-10 14:03:36] INFO  GET /api/products?page=1 200 OK (92ms)
+[2025-10-10 14:03:40] INFO  Cache miss for /api/products — rebuilding cache
+[2025-10-10 14:03:43] WARN  Slow query detected on /api/orders (312ms)
+[2025-10-10 14:03:48] ERROR Payment gateway timeout for order_id=2931
+[2025-10-10 14:03:52] INFO  Server shutting down gracefully...
