@@ -1,14 +1,26 @@
-import { app } from './app'
-import { readFile } from "fs";
-import { promisify } from "util";
+import { createServer } from 'http';
+import { app } from './app';
+import { readFile } from 'fs';
+import { promisify } from 'util';
 import {
   getLastTenLinesOfFile,
   getLastTenLinesOfFileV2,
-} from "./utils/get-last-10-lines";
+} from './utils/get-last-10-lines';
+import { initializeWebSocket } from './websocket/websocketHandler';
+
 const PORT = process.env.PORT;
 
-app.listen(PORT, async () => {
+// Create HTTP server
+const server = createServer(app);
+
+// Initialize WebSocket server
+initializeWebSocket(server);
+
+// Start server
+server.listen(PORT, async () => {
   console.log(`Express server listening on port ${PORT}`);
+  console.log(`WebSocket server available at ws://localhost:${PORT}/ws`);
+
   // const readFileAsync = promisify(readFile)
 
   // const content = await readFileAsync('src/logs/test.log', 'utf8')
@@ -25,7 +37,7 @@ app.listen(PORT, async () => {
   //   console.log(line.trim())
   // }
 
-  const lines = await getLastTenLinesOfFileV2("src/logs/test.log");
+  const lines = await getLastTenLinesOfFileV2('src/logs/test.log');
   for (const line of lines) {
     console.log(line);
   }
