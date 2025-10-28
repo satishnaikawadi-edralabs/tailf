@@ -1,6 +1,6 @@
-import WebSocket from 'ws';
-import { v4 as uuidv4 } from 'uuid';
-import { ExtendedWebSocket, BroadcastMessage } from './types';
+import WebSocket from "ws";
+import { v4 as uuidv4 } from "uuid";
+import { ExtendedWebSocket, BroadcastMessage } from "./types";
 
 export class WebSocketManager {
   private wss: WebSocket.Server;
@@ -11,15 +11,13 @@ export class WebSocketManager {
     this.clients = new Map();
   }
 
-
   public initialize(): void {
-    this.wss.on('connection', (ws: WebSocket) => {
+    this.wss.on("connection", (ws: WebSocket) => {
       this.handleConnection(ws);
     });
 
-    console.log('WebSocket manager initialized');
+    console.log("WebSocket manager initialized");
   }
-
 
   private handleConnection(ws: WebSocket): void {
     const client = ws as ExtendedWebSocket;
@@ -29,15 +27,14 @@ export class WebSocketManager {
 
     console.log(`Client connected: ${client.id}`);
 
-    client.on('close', () => {
+    client.on("close", () => {
       this.handleDisconnection(client);
     });
 
-    client.on('error', (error) => {
+    client.on("error", (error) => {
       console.error(`WebSocket error for client ${client.id}:`, error);
     });
   }
-
 
   private handleDisconnection(client: ExtendedWebSocket): void {
     console.log(`Client disconnected: ${client.id}`);
@@ -46,18 +43,14 @@ export class WebSocketManager {
 
   public broadcastToAll(data: any): void {
     const message: BroadcastMessage = {
-      type: 'broadcast',
+      type: "logs",
       data,
     };
 
-    let successCount = 0;
     this.clients.forEach((client) => {
       if (client.readyState === WebSocket.OPEN) {
         client.send(JSON.stringify(message));
-        successCount++;
       }
     });
-
-    console.log(`Broadcast sent to ${successCount} clients`);
   }
 }

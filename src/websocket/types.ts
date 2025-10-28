@@ -5,6 +5,6 @@ export interface ExtendedWebSocket extends WebSocket {
 }
 
 export interface BroadcastMessage {
-  type: 'broadcast';
+  type: string;
   data: any;
 }
