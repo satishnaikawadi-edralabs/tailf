@@ -1,12 +1,95 @@
-[2025-10-10 14:03:12] INFO  Server started on http://localhost:3000
-[2025-10-10 14:03:13] INFO  Database connected successfully (PostgreSQL)
-[2025-10-10 14:03:15] INFO  GET /api/users 200 OK (45ms)
-[2025-10-10 14:03:18] WARN  Missing "Authorization" header in request /api/profile
-[2025-10-10 14:03:22] ERROR Failed to fetch user details: user_id=42 not found
-[2025-10-10 14:03:27] INFO  POST /api/login 200 OK (132ms)
-[2025-10-10 14:03:30] INFO  User authenticated: satishnaikawadi (id=17)
-[2025-10-10 14:03:36] INFO  GET /api/products?page=1 200 OK (92ms)
-[2025-10-10 14:03:40] INFO  Cache miss for /api/products — rebuilding cache
-[2025-10-10 14:03:43] WARN  Slow query detected on /api/orders (312ms)
-[2025-10-10 14:03:48] ERROR Payment gateway timeout for order_id=2931
-[2025-10-10 14:03:52] INFO  Server shutting down gracefully...
+[2025-10-28 18:21:36.095] ERROR cache-layer - Cache refreshed
+[2025-10-28 18:21:37.097] ERROR payment-service - Cache refreshed
+[2025-10-28 18:21:38.099] INFO cache-layer - User logged in
+[2025-10-28 18:21:39.100] ERROR cache-layer - User logged in
+[2025-10-28 18:21:40.101] INFO payment-service - Session expired
+[2025-10-28 18:21:41.103] WARN api-gateway - Session expired
+[2025-10-28 18:21:42.105] ERROR cache-layer - Reconnecting to database
+[2025-10-28 18:21:43.106] DEBUG auth-service - Session expired
+[2025-10-28 18:21:44.108] ERROR cache-layer - Cache refreshed
+[2025-10-28 18:21:45.110] INFO auth-service - Token validation failed
+[2025-10-28 18:21:46.110] INFO cache-layer - Payment processed
+[2025-10-28 18:21:47.111] ERROR api-gateway - Payment processed
+[2025-10-28 18:21:48.114] INFO payment-service - Payment processed
+[2025-10-28 18:21:49.116] INFO payment-service - Cache refreshed
+[2025-10-28 18:21:50.116] WARN auth-service - User logged in
+[2025-10-28 18:21:51.118] DEBUG auth-service - Background job started
+[2025-10-28 18:21:52.119] ERROR api-gateway - Cache refreshed
+[2025-10-28 18:21:53.121] INFO payment-service - Token validation failed
+[2025-10-28 18:21:54.123] WARN api-gateway - Configuration updated
+[2025-10-28 18:21:55.124] WARN cache-layer - User logged in
+[2025-10-28 18:21:56.125] ERROR auth-service - Configuration updated
+[2025-10-28 18:21:57.125] INFO api-gateway - Configuration updated
+[2025-10-28 18:21:58.127] DEBUG cache-layer - Session expired
+[2025-10-28 18:21:59.128] ERROR auth-service - Reconnecting to database
+[2025-10-28 18:22:00.130] WARN auth-service - Configuration updated
+[2025-10-28 18:22:01.131] ERROR auth-service - Configuration updated
+[2025-10-28 18:22:02.132] INFO cache-layer - Background job started
+[2025-10-28 18:22:03.133] INFO api-gateway - Payment processed
+[2025-10-28 18:22:04.133] DEBUG cache-layer - Session expired
+[2025-10-28 18:22:05.134] DEBUG cache-layer - Cache refreshed
+[2025-10-28 18:22:06.136] ERROR auth-service - User logged in
+[2025-10-28 18:22:07.137] ERROR payment-service - User logged in
+[2025-10-28 18:22:08.139] ERROR payment-service - Session expired
+[2025-10-28 18:22:09.140] INFO auth-service - Session expired
+[2025-10-28 18:22:10.141] DEBUG cache-layer - User logged in
+[2025-10-28 18:22:11.143] INFO payment-service - Reconnecting to database
+[2025-10-28 18:22:12.144] ERROR auth-service - User logged in
+[2025-10-28 18:23:20.042] ERROR api-gateway - Cache refreshed
+[2025-10-28 18:23:20.043] DEBUG cache-layer - Token validation failed
+[2025-10-28 18:23:20.043] INFO auth-service - Session expired
+[2025-10-28 18:23:20.043] INFO cache-layer - Background job started
+[2025-10-28 18:23:20.043] INFO cache-layer - Cache refreshed
+[2025-10-28 18:32:07.606] DEBUG payment-service - Cache refreshed
+[2025-10-28 18:32:07.606] INFO payment-service - Reconnecting to database
+[2025-10-28 18:32:07.606] INFO api-gateway - Session expired
+[2025-10-28 18:32:07.606] INFO api-gateway - Session expired
+[2025-10-28 18:32:07.606] WARN api-gateway - Background job started
+[2025-10-28 18:32:07.606] INFO api-gateway - Session expired
+[2025-10-28 18:32:07.606] INFO api-gateway - Session expired
+[2025-10-28 18:32:07.606] WARN api-gateway - Background job started
+[2025-10-28 18:32:07.606] INFO api-gateway - Session expired
+[2025-10-28 18:32:07.606] INFO api-gateway - Session expired
+[2025-10-28 18:32:07.606] WARN api-gateway - Background job started
+[2025-10-28 18:32:07.606] INFO api-gateway - Session expired
+[2025-10-28 18:32:07.606] INFO api-gateway - Session expired
+[2025-10-28 18:32:07.606] WARN api-gateway - Background job started
+[2025-10-28 18:32:07.606] INFO api-gateway - Session expired
+[2025-10-28 18:32:07.606] INFO api-gateway - Session expired
+[2025-10-28 18:32:07.606] WARN api-gateway - Background job started
+[2025-10-28 18:21:47.111] ERROR api-gateway - Payment processed
+[2025-10-28 18:21:48.114] INFO payment-service - Payment processed
+[2025-10-28 18:21:49.116] INFO payment-service - Cache refreshed
+[2025-10-28 18:21:50.116] WARN auth-service - User logged in
+[2025-10-28 18:21:51.118] DEBUG auth-service - Background job started
+[2025-10-28 18:21:52.119] ERROR api-gateway - Cache refreshed
+[2025-10-28 18:21:53.121] INFO payment-service - Token validation failed
+[2025-10-28 18:21:54.123] WARN api-gateway - Configuration updated
+[2025-10-28 18:21:55.124] WARN cache-layer - User logged in
+[2025-10-28 18:21:56.125] ERROR auth-service - Configuration updated
+[2025-10-28 18:21:57.125] INFO api-gateway - Configuration updated
+[2025-10-28 18:21:58.127] DEBUG cache-layer - Session expired
+[2025-10-28 18:21:59.128] ERROR auth-service - Reconnecting to database
+[2025-10-28 18:22:00.130] WARN auth-service - Configuration updated
+[2025-10-28 18:22:01.131] ERROR auth-service - Configuration updated
+[2025-10-28 18:22:02.132] INFO cache-layer - Background job started
+[2025-10-28 18:22:03.133] INFO api-gateway - Payment processed
+[2025-10-28 18:22:04.133] DEBUG cache-layer - Session expired
+[2025-10-28 18:22:05.134] DEBUG cache-layer - Cache refreshed
+[2025-10-28 18:22:06.136] ERROR auth-service - User logged in
+[2025-10-28 18:22:07.137] ERROR payment-service - User logged in
+[2025-10-28 18:22:08.139] ERROR payment-service - Session expired
+[2025-10-28 18:22:09.140] INFO auth-service - Session expired
+[2025-10-28 18:22:10.141] DEBUG cache-layer - User logged in
+[2025-10-28 18:22:11.143] INFO payment-service - Reconnecting to database
+[2025-10-28 18:22:12.144] ERROR auth-service - User logged in
+[2025-10-28 18:23:20.042] ERROR api-gateway - Cache refreshed
+[2025-10-28 18:23:20.043] DEBUG cache-layer - Token validation failed
+[2025-10-28 18:23:20.043] INFO auth-service - Session expired
+[2025-10-28 18:23:20.043] INFO cache-layer - Background job started
+[2025-10-28 18:23:20.043] INFO cache-layer - Cache refreshed
+[2025-10-28 18:32:07.606] DEBUG payment-service - Cache refreshed
+[2025-10-28 18:32:07.606] INFO payment-service - Reconnecting to database
+[2025-10-28 18:32:07.606] INFO api-gateway - Session expired
+[2025-10-28 18:32:07.606] INFO api-gateway - Session expired
+[2025-10-28 18:32:07.606] WARN api-gateway - Background job started
