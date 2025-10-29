@@ -11,7 +11,7 @@ const getNewlyAddedLines = async(filePath: string,lastVersionFileSize?: number) 
         let remainingTextFromPreviousChunk = "";
 
         const bytesToRead = 64;
-        let startPosition = lastVersionFileSize;
+        let startPosition = lastVersionFileSize + 1;
 
         while (startPosition < updatedFileSize) {
             const remainingBytes = updatedFileSize - startPosition;
@@ -24,12 +24,12 @@ const getNewlyAddedLines = async(filePath: string,lastVersionFileSize?: number) 
             const text = remainingTextFromPreviousChunk + buffer.toString("utf8");
             const parts = text.split("\n");
             remainingTextFromPreviousChunk = parts.pop() ?? "";
-        
-            newLines = [...newLines,...parts];
+
+            newLines = [...newLines, ...parts];
             startPosition += readSize;
           }
 
-          if (remainingTextFromPreviousChunk.trim() !== "") {
+          if (remainingTextFromPreviousChunk !== "") {
             newLines.push(remainingTextFromPreviousChunk);
           }
 
