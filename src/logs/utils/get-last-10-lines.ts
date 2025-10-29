@@ -2,26 +2,6 @@ import { promises as fs } from 'fs'
 const { readFile,stat,open } = fs;
 
 
-const getLastTenLinesOfFile = async (filePath: string) => {
-
-  const content = await readFile(filePath, 'utf8')
-
-  const lines = content.split(/\n/)
-
-  const requiredLines = []
-  for (let index = lines.length - 1; index >= 0 && requiredLines.length < 10; index--) {
-    const line = lines[index]
-    requiredLines.push(line)
-  }
-
-  for(const line of requiredLines){
-    console.log(line)
-  }
-
-  return requiredLines
-}
-
-
 async function getLastTenLinesOfFileV2(filePath: string) {
   const fileStats = await stat(filePath);
   const fileSize = fileStats.size;
@@ -56,4 +36,4 @@ async function getLastTenLinesOfFileV2(filePath: string) {
 
 
 
-export { getLastTenLinesOfFile,getLastTenLinesOfFileV2 }
+export { getLastTenLinesOfFileV2 }
