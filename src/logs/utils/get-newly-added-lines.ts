@@ -4,7 +4,7 @@ const { stat,open } = promises
 
 const getNewlyAddedLines = async(filePath: string,lastVersionFileSize?: number) => {
     let newLines: string[] = [];
-    if(lastVersionFileSize){
+    if(lastVersionFileSize !== undefined){
         const file = await open(filePath, "r");
         const fileStats = await stat(filePath);
         const updatedFileSize = fileStats.size;
